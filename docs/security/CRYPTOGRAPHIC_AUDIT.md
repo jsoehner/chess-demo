@@ -16,8 +16,8 @@
 | Evaluation Layer | Coverage / Status | Audit Confidence Assessment |
 |---|---|---|
 | **First-Party Code (`src/`, `scripts/`)** | **100% Audited** (0 Custom Primitives) | 🟢 **HIGH** (Direct AST & SAST verified) |
-| **Third-Party Supply Chain** | **54.2%** (26 of 48 dependencies cataloged) | 🟡 MEDIUM (Known profiles assimilated) |
-| **Overall Audit Confidence Score** | **55.1%** | 🟡 MEDIUM (22 unassimilated supply chain dependencies) |
+| **Third-Party Supply Chain** | **53.1%** (26 of 49 dependencies cataloged) | 🟡 MEDIUM (Known profiles assimilated) |
+| **Overall Audit Confidence Score** | **54.0%** | 🟡 MEDIUM (23 unassimilated supply chain dependencies) |
 
 | **System OS Inventory** | **Pending Update** | 🟡 **Warning** (Local OS crypto components not yet inventoried) |
 
@@ -46,6 +46,7 @@
 | `bumpalo` | 3.20.2 | `pkg:cargo/bumpalo@3.20.2` | 🟡 Unassimilated (No upstream CBOM) |
 | `chess-engine` | 0.1.0 | `N/A` | 🟡 Unassimilated (No upstream CBOM) |
 | `console_error_panic_hook` | 0.1.7 | `pkg:cargo/console_error_panic_hook@0.1.7` | 🟡 Unassimilated (No upstream CBOM) |
+| `dependabot/fetch-metadata` | v3.1.0 | `pkg:github/dependabot/fetch-metadata@v3.1.0` | 🟡 Unassimilated (No upstream CBOM) |
 | `dtolnay/rust-toolchain` | stable | `pkg:github/dtolnay/rust-toolchain@stable` | 🟡 Unassimilated (No upstream CBOM) |
 | `itoa` | 1.0.18 | `pkg:cargo/itoa@1.0.18` | 🟡 Unassimilated (No upstream CBOM) |
 | `nohash-hasher` | 0.2.0 | `pkg:cargo/nohash-hasher@0.2.0` | 🟡 Unassimilated (No upstream CBOM) |
@@ -53,8 +54,7 @@
 | `serde_core` | 1.0.228 | `pkg:cargo/serde_core@1.0.228` | 🟡 Unassimilated (No upstream CBOM) |
 | `shakmaty` | 0.27.3 | `pkg:cargo/shakmaty@0.27.3` | 🟡 Unassimilated (No upstream CBOM) |
 | `unicode-ident` | 1.0.24 | `pkg:cargo/unicode-ident@1.0.24` | 🟡 Unassimilated (No upstream CBOM) |
-| `wasm-bindgen` | 0.2.120 | `pkg:cargo/wasm-bindgen@0.2.120` | 🟡 Unassimilated (No upstream CBOM) |
-| *... and 7 more unassimilated dependencies* | | | |
+| *... and 8 more unassimilated dependencies* | | | |
 
 ### ⚛️ Post-Quantum Cryptography (PQC) Modernization Roadmap
 
